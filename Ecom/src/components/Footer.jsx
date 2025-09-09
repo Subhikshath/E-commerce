@@ -1,0 +1,9 @@
+function Footer() {
+  return (
+    <footer className="footer">
+      <p>© {new Date().getFullYear()} My E-Commerce. All rights reserved.</p>
+    </footer>
+  );
+}
+
+export default Footer;
